@@ -103,6 +103,8 @@ A collection of programming practice problems and algorithm implementations focu
 
 ## CONTRIBUTION ACTIVITY
 
+![GitHub Contribution Snake](https://raw.githubusercontent.com/JOEL7034/JOEL7034/output/github-contribution-grid-snake-dark.svg)
+
 ![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=JOEL7034&bg_color=0B1428&color=CBD5E1&line=3B82F6&point=60A5FA&area=true&hide_border=true)
 
 ---
