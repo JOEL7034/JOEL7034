@@ -1,57 +1,40 @@
+# Joel Reji
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00CFFF&center=true&vCenter=true&width=500&lines=AI+ENGINEER;MACHINE+LEARNING+ENTHUSIAST;AI+RESEARCHER;BUILDING+INTELLIGENT+SYSTEMS" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=AI+Engineering+Enthusiast;Data+Analytics+%7C+Machine+Learning;Exploring+LLMs+%26+Prompt+Engineering;Turning+Ideas+Into+Practical+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=3B82F6\&center=true\&vCenter=true\&width=650\&lines=AI+Engineering+Enthusiast;Data+Analytics+%7C+Machine+Learning;Exploring+LLMs+%26+Prompt+Engineering;Turning+Ideas+Into+Practical+Solutions)" alt="Typing introduction" /> \</p>
 
-
-# 👋 Hi, I'm Joel Reji — AI Engineer & Research Enthusiast 🚀
-
-### Artificial Intelligence | Machine Learning | LLM Research
-
-**B.Tech Artificial Intelligence & Data Science | India**
-
-I am an aspiring AI Engineer passionate about building intelligent systems, exploring Large Language Models, and applying Machine Learning to real-world challenges.
-
-I enjoy experimenting with AI models, evaluating their performance, developing data-driven solutions, and continuously improving my engineering skills.
-
-
-\
-
+\<p align="center">   \<a href="[https://www.linkedin.com/in/joelreji-ai-ds/](https://www.linkedin.com/in/joelreji-ai-ds/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/JOEL7034](https://github.com/JOEL7034)">     \<img src="[https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
 ---
 
-## 💫 Talking About Me
+## About Me
 
-- 🎓 Pursuing B.Tech in Artificial Intelligence and Data Science.
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and LLM research.
-- 🧠 Exploring LLM benchmarking, model evaluation, and prompt experimentation.
-- 📊 Building predictive models and data science projects.
-- 💻 Practicing Python and Data Structures & Algorithms.
-- 🌱 Continuously learning and developing practical AI applications.
-- 🔬 Interested in AI research and intelligent system development.
-- 🤝 Open to collaboration, open-source contributions, and internship opportunities.
+I'm a B.Tech Artificial Intelligence and Data Science student interested in building practical solutions using artificial intelligence, machine learning, and data.
+
+I enjoy exploring how AI models work, experimenting with large language models, analysing datasets, and developing projects that solve real-world problems.
+
+- 🎓 B.Tech in Artificial Intelligence and Data Science
+- 🤖 Interested in AI Engineering and Machine Learning
+- 📊 Exploring Data Analytics and predictive modelling
+- 🧠 Interested in Prompt Engineering and LLM evaluation
+- 💻 Building projects and continuously improving my technical skills
 
 ---
 
-## 🛠️ Technologies I Work With
+## Technical Skills
 
-### Programming Languages
-
-
-
-### Data Science & Machine Learning
+**Programming & Data**
 
 
 \
 
 
-### AI & Research
+**AI & Machine Learning**
 
 
 \
 
 
-### Tools & Platforms
+**Tools & Platforms**
 
 
 
@@ -60,47 +43,58 @@ I enjoy experimenting with AI models, evaluating their performance, developing d
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-\<table> \<tr> \<th>Project\</th> \<th>Description\</th> \<th>Focus\</th> \</tr> \<tr> \<td>\<a href="[https://github.com/JOEL7034/malayalam-llm-reading-comprehension-evaluation](https://github.com/JOEL7034/malayalam-llm-reading-comprehension-evaluation)">\<b>Malayalam LLM Evaluation\</b>\</a>\</td> \<td>Comparative evaluation of Qwen 2.5, Gemma 2, and Llama 3.2 using the Belebele benchmark, including prompt variations and statistical comparisons.\</td> \<td>LLM Research\</td> \</tr> \<tr> \<td>\<a href="[https://github.com/JOEL7034/AIR-QUALITY-PM2.5-PREDICTION-USING-MACHINE-LEARNING](https://github.com/JOEL7034/AIR-QUALITY-PM2.5-PREDICTION-USING-MACHINE-LEARNING)">\<b>PM2.5 Air Quality Prediction\</b>\</a>\</td> \<td>Machine learning project focused on predicting PM2.5 air pollution levels.\</td> \<td>Machine Learning\</td> \</tr> \<tr> \<td>\<a href="[https://github.com/JOEL7034/Sales-Forecasting-with-Linear-Regression](https://github.com/JOEL7034/Sales-Forecasting-with-Linear-Regression)">\<b>Sales Forecasting\</b>\</a>\</td> \<td>Sales forecasting using linear regression and Python data analysis tools.\</td> \<td>Data Science\</td> \</tr> \<tr> \<td>\<a href="[https://github.com/JOEL7034/LeetCode](https://github.com/JOEL7034/LeetCode)">\<b>DSA Practice\</b>\</a>\</td> \<td>A collection of programming practice and algorithmic problem-solving exercises.\</td> \<td>Problem Solving\</td> \</tr> \</table>
+### 01. Malayalam LLM Reading Comprehension Evaluation
+
+Comparative evaluation of open-source language models using the Belebele benchmark, with prompt experiments and statistical analysis.
+
+**Focus:** LLM Evaluation · Prompt Engineering · NLP · Python
+
+[View Repository →](https://github.com/JOEL7034/malayalam-llm-reading-comprehension-evaluation)
+
+### 02. Air Quality PM2.5 Prediction
+
+A machine learning project focused on predicting PM2.5 air pollution levels using data-driven modelling.
+
+**Focus:** Machine Learning · Python · Predictive Analytics
+
+[View Repository →](https://github.com/JOEL7034/AIR-QUALITY-PM2.5-PREDICTION-USING-MACHINE-LEARNING)
+
+### 03. Sales Forecasting with Linear Regression
+
+A data analytics and machine learning project using linear regression to explore sales forecasting.
+
+**Focus:** Python · Pandas · Matplotlib · Regression
+
+[View Repository →](https://github.com/JOEL7034/Sales-Forecasting-with-Linear-Regression)
+
+### 04. Data Structures & Algorithms
+
+A collection of programming practice problems and solutions focused on strengthening problem-solving skills.
+
+**Focus:** Python · DSA · Problem Solving
+
+[View Repository →](https://github.com/JOEL7034/LeetCode)
+
+---
+
+## Current Learning Focus
+
+- Developing practical AI engineering skills
+- Understanding machine learning algorithms and model evaluation
+- Exploring LLM architectures and prompt engineering techniques
+- Improving data analysis and visualization skills
+- Strengthening DSA and software development fundamentals
 
 ---
 
-## 📊 GitHub Statistics
+## Let's Connect
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=JOEL7034&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=JOEL7034\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=JOEL7034&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=JOEL7034\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Most used languages" /> \</p>
+I'm interested in connecting with developers, researchers, AI enthusiasts, and professionals working in artificial intelligence and data science.
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=JOEL7034&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=JOEL7034\&theme=tokyonight\&hide_border=true)" width="70%" alt="GitHub contribution streak" /> \</p>
-
----
-
-## 📈 Contribution Activity
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=JOEL7034&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=JOEL7034\&theme=tokyo-night\&hide_border=true)" alt="Contribution activity graph" /> \</p>
-
----
-
-## 🎯 Current Goals
-
-- Build practical and well-documented AI applications.
-- Deepen my understanding of LLM architectures and evaluation.
-- Strengthen Data Structures & Algorithms.
-- Improve software engineering and problem-solving skills.
-- Contribute to meaningful open-source projects.
-- Explore AI engineering and research opportunities.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with AI engineers, researchers, developers, and people working on meaningful technology.
-
-
-
-
-
----
+\<p align="center">   \<a href="[https://www.linkedin.com/in/joelreji-ai-ds/](https://www.linkedin.com/in/joelreji-ai-ds/)">     \<img src="[https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
 \<p align="center">
-&#x20; \<i>"Building intelligent systems, one experiment at a time."\</i>
+&#x20; \<i>Learning continuously. Building practically. Exploring intelligently.\</i>
 \</p>
