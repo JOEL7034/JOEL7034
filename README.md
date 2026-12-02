@@ -1,3 +1,9 @@
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00CFFF&center=true&vCenter=true&width=500&lines=AI+ENGINEER;MACHINE+LEARNING+ENTHUSIAST;AI+RESEARCHER;BUILDING+INTELLIGENT+SYSTEMS" />
+</p>
+
+
 # 👋 Hi, I'm Joel Reji — AI Engineer & Research Enthusiast 🚀
 
 ### Artificial Intelligence | Machine Learning | LLM Research
